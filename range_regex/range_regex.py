@@ -17,7 +17,7 @@ def bounded_regex_for_range(min_, max_):
 
 
 def regex_for_range(min_, max_):
-    """
+    r"""
     > regex_for_range(12, 345)
     '1[2-9]|[2-9]\d|[1-2]\d{2}|3[0-3]\d|34[0-5]'
     """
